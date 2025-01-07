@@ -4,9 +4,9 @@
 |网络系统|网络运营商-3家|UPS已配备|
 
 
-|| Item   | In Stock | Price |
-|| :---------------- | :------: | ----: |
-|| 变压器 |   True   | 23.99 |
-|| 分电归 |   True   | 23.99 |
-|| PDU    |  False   | 19.99 |
-|| Codecademy Hoodie |  False   | 42.99 |
+| Item   | In Stock | Price |
+| :---------------- | :------: | ----: |
+| 变压器 |   True   | 23.99 |
+| 分电归 |   True   | 23.99 |
+| PDU    |  False   | 19.99 |
+| Codecademy Hoodie |  False   | 42.99 |
