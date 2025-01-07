@@ -28,5 +28,5 @@
 | 配置 | 详情 |  check mark | 
 |:---------------- | :------: | :------: | 
 |水力冷却系统|有水帘子，无管道，无供水|X| 
-|冷热隔离（内）| [有隔离板，有进行空洞填补](https://github.com/ShubinJerry-Yuan/ND-site/wiki/%E5%86%B7%E7%83%AD%E9%9A%94%E7%A6%BB%EF%BC%88%E5%86%85%EF%BC%89)!|✓|
+|冷热隔离（内）| [点击查看](https://github.com/ShubinJerry-Yuan/ND-site/wiki/%E5%86%B7%E7%83%AD%E9%9A%94%E7%A6%BB%EF%BC%88%E5%86%85%EF%BC%89)!|✓|
 |冷热隔离（外）||N/A|
