@@ -5,8 +5,8 @@
 
 
 |电力系统| Item   | In Stock | Price |
-| :---------------- | :------: | ----: |
-| 变压器 |   True   | 23.99 |
-| 分电归 |   True   | 23.99 |
-| PDU    |  False   | 19.99 |
-| Codecademy Hoodie |  False   | 42.99 |
+| | :---------------- | :------: | ----: |
+| | 变压器 |   True   | 23.99 |
+| | 分电归 |   True   | 23.99 |
+| | PDU    |  False   | 19.99 |
+| | Codecademy Hoodie |  False   | 42.99 |
